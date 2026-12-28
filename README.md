@@ -8,6 +8,9 @@ Rocky的AI相关收藏索引。
 ## 技能与工具
 - AI投标文档技能：https://github.com/Rock-wang-cloud/ai-bid-document
 - Cindy源码：https://github.com/Rock-wang-cloud/cindy
+- MarkItDown：https://github.com/Rock-wang-cloud/markitdown
+- AKShare：https://github.com/Rock-wang-cloud/akshare
+- PokerKit：https://github.com/Rock-wang-cloud/pokerkit
 
 ## 个人档案（私有）
 - personal-ai-profile：https://github.com/Rock-wang-cloud/personal-ai-profile
